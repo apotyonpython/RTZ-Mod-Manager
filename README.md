@@ -1,35 +1,49 @@
 # RTZ Mod Manager
 
-**Download, install, update, and remove RTZ mods and tools in one place.** RTZ Mod Manager is a Windows app for GTA VI Story Mode players using VISE. Pick a mod from the library and the manager puts its files in the right folders.
+Install, update, disable, and remove RTZ mods for GTA VI Story Mode on Windows.
 
-![RTZ Mod Manager showing QuickCMD, RTZ Target, and the RTZ PolyZones preview in the mod library](RTZ-Mod-Manager.png)
+[Download the latest Windows release](https://github.com/apotyonpython/RTZ-Mod-Manager/releases/latest) · [All releases](https://github.com/apotyonpython/RTZ-Mod-Manager/releases)
 
-[Windows downloads and release notes](https://github.com/apotyonpython/RTZ-Mod-Manager/releases)
+![Example mod library with separate icons for QuickCMD, RTZ Target, RTZ PolyZones, RTZ Inventory, and RTZ No NPC Mod](RTZ-Mod-Manager.png)
 
-## Get started
+## Install or upgrade
 
 You'll need 64-bit Windows, .NET Framework 4.8, and a compatible VISE installation. Use the manager for offline Story Mode.
 
-1. Close the game and AmericasLauncher.
-2. Extract the Windows ZIP outside your game folder and run `RTZ-Mod-Manager.exe`.
-3. Check **Game directory**. If the detected folder is wrong, open **Settings** and choose **Select folder**, then pick `vise.ini` in your active VISE installation.
-4. Pick **Install** next to a mod. Review the destination and confirm. If the manager recognizes a supported existing installation, choose **Import** instead.
+1. Close the game, AmericasLauncher, and any running copy of RTZ Mod Manager.
+2. Download the **Win64 ZIP** from the release assets. Extract it to a new folder outside your game folder and run `RTZ-Mod-Manager.exe`.
+3. If you're upgrading, use the same Windows account to keep your library, settings, and backups. Check **Game directory**. To change it, open **Settings → Select folder** and choose `vise.ini` in your active VISE installation.
+4. Select **Check for updates**. Choose **Install** next to a mod, review the destination, and confirm. If the manager recognizes an existing installation, choose **Import**.
 
-## Manage your mods
+## What's new in v0.1.0.4
 
-- **Update automatically.** With auto-update enabled, the manager checks GitHub on launch and every hour while open. It applies compatible, verified stable updates when the game and launcher are closed.
-- **Update manually.** Select **Check for updates**, then update one mod or use **Update all**. You can turn off automatic updates for individual mods.
-- **Disable temporarily.** Flip a mod's switch to turn it off without losing your settings. Disabled mods stay disabled after updates.
-- **Remove a mod.** Open **Manage** or the three-dot menu and choose **Remove**. The manager restores any originals it backed up and keeps your configuration and saved zones.
+RTZ Inventory has a green backpack and RTZ No NPC Mod has a coral crossed-out person. Mods without a preset icon show colored initials.
+
+Upgrade the manager once to get automatic icon updates. The manager checks the GitHub catalog at startup, every hour while open, and when you select **Check for updates**. Icon changes appear even when **Auto-update mods** is off. You can keep your mods installed. If GitHub is unavailable, the manager uses the last saved catalog.
 
 ## Mod library
 
 | Mod | What it does |
 | --- | --- |
-| [QuickCMD](https://github.com/apotyonpython/QuickCMD---Vise--Mod-Menu-PC--) | Run slash commands from an in-game console. The QuickCMD build must match your VISE version. |
-| [RTZ Target](https://github.com/apotyonpython/RTZ_Target) | Interact with vehicles through a contextual action menu. Requires the VISE Luau plugin. |
-| RTZ PolyZones | Draw, edit, and save interaction zones. The local ZIP preview requires RTZ Target v0.1.5. |
+| [QuickCMD](https://github.com/apotyonpython/QuickCMD---Vise--Mod-Menu-PC--) | Run slash commands from an in-game console. Match the QuickCMD build to your VISE version. |
+| [RTZ Target](https://github.com/apotyonpython/RTZ_Target) | Interact with vehicles through an action menu. Requires the VISE Luau plugin. |
+| [RTZ PolyZones](https://github.com/apotyonpython/RTZ_PolyZones) | Draw, edit, and save interaction zones. v0.1.3 works with Target v0.1.5 and v0.1.6. Cursor drawing requires VISE 1.0.1. |
+| [RTZ Inventory](https://github.com/apotyonpython/RTZ_Inventory/releases/tag/v0.4.3) | Manage your inventory. This pre-release is a work in progress and some features may not work. |
+| [RTZ No NPC Mod](https://github.com/apotyonpython/RTZ_NoNPC) | Hide pedestrians, clear both pedestrians and traffic, or press F1 to restore normal streets. Requires VISE 1.0.1 with Luau. |
 
-**Already using Target and PolyZones?** Choose **Import existing zones** to register a supported installation. The preview shares a script with Target, so remove PolyZones before changing or removing Target.
+**Installing the Inventory pre-release**
 
-Check **Coming soon** for feature announcements and **Activity** for recent changes or installation errors.
+Back up your save. Open **⋯ → GitHub releases** on the Inventory row and download `RTZ-Inventory-v0.4.3-Manager.zip`. Choose **⋯ → Install from file** and select that ZIP. While Inventory has only a pre-release, the manager may show **Check incomplete**. Open **Activity** for details. Other mods and icons can still refresh.
+
+**Using Target with PolyZones**
+
+For a supported manual installation, choose **Settings → Import existing zones**. You can update Target from v0.1.5 to v0.1.6 with PolyZones v0.1.3 enabled or disabled. The manager keeps that setting. Remove PolyZones first if you want to uninstall Target.
+
+## Manage your mods
+
+- With **Auto-update mods** on, the manager applies compatible, verified stable updates when the game and launcher are closed. You can turn off automatic updates for individual mods.
+- To update manually, select **Check for updates**, then update one mod or choose **Update all**.
+- Use a mod's switch to disable it temporarily. Disabled mods stay disabled through updates.
+- To uninstall a mod, open **Manage** or **⋯** and choose **Remove**. The manager restores backed-up originals and keeps your configuration and saved zones.
+
+Check **Coming soon** for announcements and **Activity** for recent changes or installation errors.
